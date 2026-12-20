@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,All required fields are present and values are in the expected format.,ACCEPT - All required fields present; numeric checks passed.,PASS,Evidence/synthetic_test_inputs.png; T01 result in Synthetic_Tests.
+T02,Missing or empty input,Input with a missing required field should be rejected.,REJECT - sample_id is empty.,PASS,Evidence/synthetic_test_inputs.png; T02 result in Synthetic_Tests.
+T03,Constraint violation,Input with a non-numeric value in the value field should be rejected.,REJECT - value contains ABC instead of a numeric value.,PASS,Evidence/synthetic_test_inputs.png; T03 result in Synthetic_Tests.
